@@ -1,0 +1,6 @@
+{
+  "name": "hey-noxi",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.js", "dev": "node dev.js" }
+}
