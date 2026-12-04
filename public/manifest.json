@@ -4,8 +4,8 @@
   "description": "Pose ta question, Noxi cherche et répond avec ses sources.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0e0f13",
-  "theme_color": "#0e0f13",
+  "background_color": "#0a0612",
+  "theme_color": "#0a0612",
   "lang": "fr",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
