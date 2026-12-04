@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hey Noxi · pose ta question</title>
+<link rel="icon" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0e0f13">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app" class="accueil">
+  <header>
+    <img class="mascotte" src="noxi.png" alt="Noxi, le dragon">
+    <h1>Hey <span>Noxi</span></h1>
+    <p>Pose ta question comme à Google : Noxi, ton dragon, fouille le web et te rapporte la réponse avec ses sources.</p>
+  </header>
+  <section id="fil" aria-live="polite"></section>
+  <form id="form">
+    <input id="q" autocomplete="off" placeholder="Hey Noxi, …" maxlength="1000" required>
+    <button aria-label="Demander">➜</button>
+  </form>
+  <div id="idees">
+    <button type="button" class="chip">Quelle météo à Paris demain ?</button>
+    <button type="button" class="chip">Recette de crêpes pour 4</button>
+    <button type="button" class="chip">Quels projets a fait Justine ?</button>
+  </div>
+  <footer><button type="button" id="nouveau" class="lien">↺ Nouvelle recherche</button> <small id="mode"></small></footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
